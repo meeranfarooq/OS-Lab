@@ -2,7 +2,7 @@
 # Variables, user input and command-line arguments
 # Run: chmod +x demo.sh && ./demo.sh arg1 arg2
 
-x="NAQEEB"
+x="MEERAN"
 y=1
 echo "Hello $x"
 
